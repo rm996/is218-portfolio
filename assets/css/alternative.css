@@ -1,0 +1,54 @@
+:root {
+    --background: #10141e;
+    --text: #f4f5f8;
+    --muted: #b9c0cf;
+    --accent: #a8baff;
+    --line: #343c50;
+}
+
+h1, h2, h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+h1 {
+    font-size: clamp(40px, 7vw, 85px);
+}
+
+h1 em {
+    font-style: normal;
+}
+
+.button {
+    background: var(--accent);
+    color: #10141e;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background: white;
+    color: #10141e;
+}
+
+.project {
+    background: #202737;
+    border: 1px solid var(--line);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.project-art {
+    border-radius: 8px;
+}
+
+.interest-grid article {
+    background: #202737;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.skip-link {
+    color: #10141e;
+}
