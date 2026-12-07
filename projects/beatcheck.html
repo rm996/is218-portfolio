@@ -1,123 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>BeatCheck | Riya Menon</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeatCheck | Riya Menon</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/personal.css">
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
+
+<body class="personal">
+
 <header>
-    <nav>
-        <a class="logo" href="../index.html">RIYA MENON.</a>
-        <div class="nav-links">
-            <a href="../index.html#work">Work</a>
-            <a href="../about.html">About</a>
-            <a href="../contact.html">Contact</a>
-        </div>
-    </nav>
+<nav>
+<a class="brand" href="../index.html">rm<span>.</span></a>
+<div class="nav-links">
+<a href="../index.html#work">Work</a>
+<a href="../about.html">About</a>
+<a href="../index.html#process">Process</a>
+<a href="../contact.html">Contact</a>
+</div>
+</nav>
 </header>
-<main id="main">
-    <section class="hero">
-        <p class="eyebrow">01 / INDIVIDUAL CASE STUDY</p>
-        <h1>BeatCheck.</h1>
-        <p class="intro">
-            A music trivia web application designed around
-            interactive gameplay, personal accounts and
-            saved game results.
-        </p>
-        <p class="status">Current status: In development</p>
-        <a class="button"
-           href="https://github.com/rm996/is218-beatcheck">
-            View source code
-        </a>
-    </section>
 
-    <div class="project-art beatcheck">
-        <div class="record"></div>
-        <span>BeatCheck.</span>
-    </div>
+<main>
 
-    <section class="interests">
-        <p class="eyebrow">THE PROBLEM</p>
-        <h2>Making music interactive.</h2>
-        <p>
-            BeatCheck explores how music knowledge can become
-            an engaging interactive experience. The goal is to
-            allow users to play trivia rounds, track their
-            results and access their own game history.
-        </p>
-    </section>
+<section class="personal-hero">
+<p class="eyebrow">01 / INDIVIDUAL CASE STUDY</p>
+<h1>BeatCheck<span>.</span></h1>
+<h2>Where music meets interaction.</h2>
 
-    <section class="interests">
-        <p class="eyebrow">DESIGN &amp; ENGINEERING</p>
-        <h2>My decisions.</h2>
-        <div class="interest-grid">
-            <article>
-                <h3>Visual design</h3>
-                <p>A music-inspired dark interface with green
-                accents and a clear gameplay hierarchy.</p>
-            </article>
-            <article>
-                <h3>Architecture</h3>
-                <p>The planned architecture uses Flask,
-                SQLAlchemy and SQLite to manage application
-                logic and persistent data.</p>
-            </article>
-            <article>
-                <h3>Authentication</h3>
-                <p>Flask-Login is the planned authentication
-                framework for protecting private user data.</p>
-            </article>
-        </div>
-    </section>
+<p class="intro-text">
+An interactive music trivia application exploring
+how different visual styles and gameplay mechanics
+can shape the user experience.
+</p>
 
-    <section class="interests">
-        <p class="eyebrow">MY CONTRIBUTION</p>
-        <h2>Development process.</h2>
-        <p>
-            My current contribution includes defining the
-            application concept, planning the technical
-            architecture and establishing the project repository.
-        </p>
-        <a href="https://github.com/rm996/is218-beatcheck/blob/main/SPEC.md">
-            Project specification
-        </a>
-    </section>
+<div class="tags">
+<span>UX Design</span>
+<span>Interaction Design</span>
+<span>Python</span>
+<span>Flask</span>
+<span>JavaScript</span>
+<span>API Integration</span>
+</div>
 
-    <section class="interests">
-        <p class="eyebrow">VERIFICATION</p>
-        <h2>Testing &amp; results.</h2>
-        <p>
-            Planned verification includes automated tests for
-            game logic, authentication, data persistence and
-            account access boundaries.
-        </p>
-        <p>
-            Final test results and a working application link
-            will be added after implementation and verification.
-        </p>
-        <a href="https://github.com/rm996/is218-beatcheck/pulls">
-            Development pull requests
-        </a>
-    </section>
+<div class="project-links">
+<a href="https://rm996.github.io/is218-beatcheck/">Explore BeatCheck ↗</a>
+<a href="https://github.com/rm996/is218-beatcheck">Source code ↗</a>
+</div>
+</section>
 
-    <section class="contact-section">
-        <p class="eyebrow">REFLECTION &amp; LIMITS</p>
-        <h2>What comes next.</h2>
-        <p>
-            My next step is to implement and verify the complete
-            user journey. This project is an opportunity to
-            understand how interface design, backend logic,
-            authentication and testing work together.
-        </p>
-        <a href="../index.html#work">Back to selected work</a>
-    </section>
+<section class="personal-section">
+<p class="eyebrow">01 / THE CONCEPT</p>
+<h2>Making music interactive.</h2>
+
+<p>I wanted to create an experience that combines
+music, creativity and technology. BeatCheck turns
+music knowledge into an interactive challenge
+that users can return to and improve at.</p>
+
+<p>The project explores how interface design,
+feedback and different gameplay mechanics can
+influence engagement.</p>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">02 / DESIGN EXPLORATION</p>
+<h2>One concept. Two experiences.</h2>
+
+<p>I explored two distinct design directions
+to see how the same music trivia concept could
+support different styles of interaction.</p>
+
+<div class="work-grid">
+
+<article class="work-card">
+<a class="cover beatcheck-cover"
+href="https://rm996.github.io/is218-beatcheck/play.html">
+<span>CONCEPT A / CLASSIC</span>
+<h3>BeatCheck.</h3>
+<div class="soundwave" aria-hidden="true">
+<i></i><i></i><i></i><i></i><i></i>
+<i></i><i></i><i></i><i></i><i></i>
+</div>
+<small>Play at your own pace.</small>
+</a>
+
+<h3>Classic mode</h3>
+<p>A music-streaming-inspired interface with
+green accents, minimal distractions and
+accuracy-based scoring.</p>
+
+<p>Designed around readability, clear navigation
+and a relaxed gameplay experience.</p>
+
+<a href="https://rm996.github.io/is218-beatcheck/play.html">
+Try Classic mode ↗</a>
+</article>
+
+<article class="work-card">
+<a class="cover"
+style="background:#211032;color:#d8a4ff"
+href="https://rm996.github.io/is218-beatcheck/arcade.html">
+<span>CONCEPT B / ARCADE</span>
+<h3>Arcade.</h3>
+<small>15 seconds. 3 lives. Beat the clock.</small>
+</a>
+
+<h3>Arcade mode</h3>
+<p>A competitive experience with neon purple
+visuals, timed questions, limited lives,
+score multipliers and streaks.</p>
+
+<p>Designed around urgency, motivation and
+immediate visual feedback.</p>
+
+<a href="https://rm996.github.io/is218-beatcheck/arcade.html">
+Try Arcade mode ↗</a>
+</article>
+
+</div>
+
+<div class="project-links">
+<a href="https://rm996.github.io/is218-beatcheck/design.html">
+View design exploration ↗</a>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">03 / USER EXPERIENCE</p>
+<h2>Designing the interactions.</h2>
+
+<div class="personal-interests">
+
+<article>
+<span>01.</span>
+<h3>Immediate feedback</h3>
+<p>Answer feedback helps players understand
+their mistakes and learn as they progress.</p>
+</article>
+
+<article>
+<span>02.</span>
+<h3>Progress visibility</h3>
+<p>Question counters, progress bars and scores
+communicate the current state of the game.</p>
+</article>
+
+<article>
+<span>03.</span>
+<h3>Replayability</h3>
+<p>Randomized questions and answer choices
+help create variety across gameplay sessions.</p>
+</article>
+
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">04 / IMPLEMENTATION</p>
+<h2>From concept to application.</h2>
+
+<p>I developed the project from its initial
+specification through implementation,
+testing and browser-based demonstrations.</p>
+
+<ul>
+<li>Music trivia gameplay and automated scoring.</li>
+<li>User registration and secure authentication.</li>
+<li>Private dashboards and saved game history.</li>
+<li>Profile settings and password management.</li>
+<li>Two interactive browser gameplay experiences.</li>
+<li>Online question loading with an offline fallback.</li>
+<li>Competitive Arcade scoring, timers and lives.</li>
+</ul>
+
+<p>The full Flask application uses SQLite and
+SQLAlchemy for persistent user data. The public
+browser demonstrations use JavaScript and do not
+require an account.</p>
+
+<p>The latest Arcade and question-loading updates
+have been implemented and pushed to GitHub.
+Final deployment verification is pending.</p>
+
+<div class="project-links">
+<a href="https://github.com/rm996/is218-beatcheck/blob/main/SPEC.md">
+Project specification ↗</a>
+<a href="https://rm996.github.io/is218-beatcheck/research.html">
+Technical research ↗</a>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">05 / TESTING AND VALIDATION</p>
+<h2>Building with confidence.</h2>
+
+<div class="personal-interests">
+
+<article>
+<span>37</span>
+<h3>Passing tests</h3>
+<p>Automated Flask application tests verified
+on December 7, 2026.</p>
+</article>
+
+<article>
+<span>02</span>
+<h3>Design directions</h3>
+<p>Two interactive approaches to the same
+music trivia concept.</p>
+</article>
+
+<article>
+<span>10</span>
+<h3>Questions per round</h3>
+<p>A manageable gameplay structure with
+clear progress and results.</p>
+</article>
+
+</div>
+
+<p>Automated testing covered game logic,
+authentication, account isolation, saved results,
+profile settings and an end-to-end browser journey.</p>
+
+<p>Docker execution, live API availability,
+Arcade-specific testing and independent usability
+evaluation remain unverified.</p>
+
+<div class="project-links">
+<a href="https://github.com/rm996/is218-beatcheck/blob/main/CHECKS.md">
+Testing evidence ↗</a>
+<a href="https://github.com/rm996/is218-beatcheck/pulls">
+Development pull requests ↗</a>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">06 / REFLECTION</p>
+<h2>What I took away.</h2>
+
+<p>BeatCheck helped me explore the connection
+between visual design, user behavior and
+technical development.</p>
+
+<p>Creating two different gameplay experiences
+showed me how design is about more than appearance.
+Timing, feedback, navigation and scoring can
+change the way someone interacts with an application.</p>
+
+<p>Moving forward, I would like to explore
+usability testing with different players,
+accessibility improvements and more personalized
+music categories.</p>
+</section>
+
+<section class="personal-contact">
+<a class="personal-button" href="../index.html#work">
+← Back to selected work
+</a>
+</section>
+
 </main>
+
 <footer>
-    <span>Riya Menon / 2026</span>
-    <a href="https://github.com/rm996">GitHub</a>
+<span>Designed &amp; developed by Riya Menon · 2026</span>
+<a href="https://github.com/rm996">GitHub</a>
 </footer>
+
 </body>
 </html>

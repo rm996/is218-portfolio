@@ -153,3 +153,75 @@ Retest result: Pending.
 - Application evidence: Pending.
 - Professional materials: Incomplete.
 - Published website: Pending.
+
+## December 7, 2026 — Final Personalization
+
+### Personal identity
+
+The portfolio was updated to reflect my identity as
+Riya Menon, a Human-Computer Interaction major.
+
+The selected design uses cream backgrounds, sage and
+olive accents, editorial typography and minimal layouts.
+
+### Design improvements
+
+- Personalized homepage and introduction.
+- Consistent personal branding.
+- Updated About and Contact pages.
+- Professional university email on the Contact page.
+- Completed BeatCheck and Bench & Bolt case studies.
+- Custom project illustrations using CSS.
+- Responsive project grids and visible focus styling.
+- Original alternative design retained.
+
+### Project evidence
+
+BeatCheck:
+- 37 automated tests passed.
+- Classic and Arcade gameplay experiences.
+- Authentication, dashboards and persistent game results.
+- Latest Arcade deployment requires confirmation.
+
+Bench & Bolt:
+- 17 automated tests passed.
+- Customer intake, repair receipts and status tracking.
+- Individual contributions and collaboration documented.
+- Independent peer usability testing remains unverified.
+
+### Portfolio verification
+
+December 7, 2026:
+
+Automated local link checks:
+
+- index.html: PASS (11 links)
+- about.html: PASS (6 links)
+- contact.html: PASS (5 links)
+- projects/beatcheck.html: PASS (8 links)
+- projects/group.html: PASS (8 links)
+- alternatives/concept-b.html: PASS (11 links)
+
+Total: 49 local links checked across six pages.
+No missing local file paths were detected.
+
+The homepage and case studies were visually checked
+using a local HTTP server. A stylesheet loading issue
+was resolved by reloading through the local server.
+
+### Remaining limitations
+
+- External links and final deployment require confirmation.
+- Mobile and keyboard usability require final manual checks.
+- Independent usability testing remains unverified.
+- LinkedIn and resume are intentionally excluded,
+  pending instructor approval for private submission.
+
+### Reflection
+
+This portfolio brings together my interests in
+human-computer interaction, design and development.
+
+The final design prioritizes personal identity,
+clear navigation, readable content and accessible
+project evidence rather than unnecessary decoration.
