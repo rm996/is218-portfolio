@@ -1,62 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Group Project | Riya Menon</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bench &amp; Bolt | Riya Menon</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/personal.css">
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
+
+<body class="personal">
+
 <header>
-    <nav>
-        <a class="logo" href="../index.html">RIYA MENON.</a>
-        <div class="nav-links">
-            <a href="../index.html#work">Work</a>
-            <a href="../about.html">About</a>
-            <a href="../contact.html">Contact</a>
-        </div>
-    </nav>
+<nav>
+<a class="brand" href="../index.html">rm<span>.</span></a>
+<div class="nav-links">
+<a href="../index.html#work">Work</a>
+<a href="../about.html">About</a>
+<a href="../index.html#process">Process</a>
+<a href="../contact.html">Contact</a>
+</div>
+</nav>
 </header>
-<main id="main">
-    <section class="hero">
-        <p class="eyebrow">02 / COLLABORATIVE CASE STUDY</p>
-        <h1>Customer Studio<br><em>Project.</em></h1>
-        <p class="intro">
-            A collaborative application development project
-            focused on understanding customer needs and
-            translating requirements into software.
-        </p>
-        <p class="status">Case study awaiting project details.</p>
-    </section>
 
-    <section class="interests">
-        <h2>Project overview.</h2>
-        <p>Project requirements and customer problem
-        will be documented here.</p>
-    </section>
+<main>
 
-    <section class="interests">
-        <h2>My contribution.</h2>
-        <p>Individual responsibilities, implementation
-        decisions and contribution evidence are pending.</p>
-    </section>
+<section class="personal-hero">
+<p class="eyebrow">02 / COLLABORATIVE CASE STUDY</p>
+<h1>Bench &amp;<br>Bolt<span>.</span></h1>
+<h2>Simplifying the customer repair experience.</h2>
 
-    <section class="interests">
-        <h2>Collaboration.</h2>
-        <p>Shared repository, issues, pull requests
-        and peer review evidence will be linked here.</p>
-    </section>
+<p class="intro-text">
+A collaborative software project designed around
+the daily workflow of a bicycle repair shop.
+</p>
 
-    <section class="contact-section">
-        <h2>Results &amp; reflection.</h2>
-        <p>Verified results and lessons learned will be
-        added as the project progresses.</p>
-        <a href="../index.html#work">Back to selected work</a>
-    </section>
+<div class="tags">
+<span>Customer Experience</span>
+<span>Workflow Design</span>
+<span>Python</span>
+<span>SQLite</span>
+<span>JavaScript</span>
+</div>
+
+<div class="project-links">
+<a href="https://priyabriya.github.io/Group-Customer-Studio/app.html">Try the application ↗</a>
+<a href="https://github.com/priyabriya/Group-Customer-Studio">GitHub repository ↗</a>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">01 / THE PROBLEM</p>
+<h2>Making repair requests easier.</h2>
+
+<p>Small repair shops need a straightforward way to
+collect customer information, organize repair requests
+and communicate the status of each repair.</p>
+
+<p>Our goal was to create a structured workflow that
+reduces confusion and helps staff manage requests
+without unnecessary complexity.</p>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">02 / THE EXPERIENCE</p>
+<h2>From request to repair.</h2>
+
+<div class="personal-interests">
+<article>
+<span>01.</span>
+<h3>Customer intake</h3>
+<p>Collect the customer's name, bicycle type,
+repair problem and preferred repair day.</p>
+</article>
+
+<article>
+<span>02.</span>
+<h3>Review request</h3>
+<p>Staff review incoming requests and determine
+whether they can accept the repair.</p>
+</article>
+
+<article>
+<span>03.</span>
+<h3>Track progress</h3>
+<p>Update repair status and maintain a clear
+record of each request.</p>
+</article>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">03 / MY ROLE</p>
+<h2>My contribution.</h2>
+
+<p>I contributed to requirements, implementation,
+testing and project documentation.</p>
+
+<ul>
+<li>Defined customer requirements and acceptance criteria.</li>
+<li>Worked on intake validation and repair receipts.</li>
+<li>Contributed to the repair queue workflow.</li>
+<li>Tested valid and invalid status transitions.</li>
+<li>Checked that repair information persisted between sessions.</li>
+<li>Improved instructions and prepared handoff documentation.</li>
+</ul>
+
+<div class="project-links">
+<a href="https://github.com/priyabriya/Group-Customer-Studio/issues">Project issues ↗</a>
+<a href="https://github.com/priyabriya/Group-Customer-Studio/pull/13">Contribution evidence ↗</a>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">04 / DESIGN DECISIONS</p>
+<h2>Designing for clarity.</h2>
+
+<div class="personal-interests">
+<article>
+<span>01.</span>
+<h3>Clear feedback</h3>
+<p>Repair receipts provide confirmation that a
+request has been successfully recorded.</p>
+</article>
+
+<article>
+<span>02.</span>
+<h3>Error prevention</h3>
+<p>Required fields and controlled status transitions
+prevent incomplete or inconsistent repair records.</p>
+</article>
+
+<article>
+<span>03.</span>
+<h3>Visibility of status</h3>
+<p>Staff can distinguish pending, accepted and
+completed requests without guessing their progress.</p>
+</article>
+</div>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">05 / TESTING</p>
+<h2>Checking the experience.</h2>
+
+<div class="process-grid">
+<a href="https://github.com/priyabriya/Group-Customer-Studio/blob/main/CHECKS.md">
+<span>AUTOMATED VERIFICATION</span>
+<h3>17 tests passed.</h3>
+<p>Testing covered intake, validation, receipts,
+persistence and repair status transitions.</p>
+</a>
+
+<a href="https://priyabriya.github.io/Group-Customer-Studio/record.html">
+<span>COLLABORATION</span>
+<h3>Project record ↗</h3>
+<p>Development decisions, contributions,
+workflow evidence and handoff documentation.</p>
+</a>
+</div>
+
+<p>The Python application uses SQLite, while the
+browser demonstration uses local storage.
+They are separate implementations.</p>
+
+<p>Simulated customer feedback was used during
+development. Independent peer usability testing
+and retesting remain unverified.</p>
+</section>
+
+<section class="personal-section">
+<p class="eyebrow">06 / REFLECTION</p>
+<h2>What I learned.</h2>
+
+<p>This project helped me understand how customer
+requirements translate into interface decisions
+and technical constraints.</p>
+
+<p>From an HCI perspective, the experience reinforced
+the importance of clear feedback, error prevention
+and making the current state of a system visible
+to its users.</p>
+
+<p>Future improvements could include accessibility
+testing, independent usability evaluation and
+connecting the browser interface to a shared database.</p>
+</section>
+
+<section class="personal-contact">
+<a class="personal-button" href="../index.html#work">← Back to selected work</a>
+</section>
+
 </main>
+
 <footer>
-    <span>Riya Menon / 2026</span>
+<span>Designed &amp; developed by Riya Menon · 2026</span>
+<a href="https://github.com/rm996">GitHub</a>
 </footer>
+
 </body>
 </html>
