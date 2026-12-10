@@ -712,3 +712,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 });
+
+// Replace the outdated BeatCheck comparison preview.
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".journal-preview").forEach(el => {
+        const heading = el.querySelector("strong");
+        if (heading && heading.textContent.includes("BEATCHECK")) {
+            el.remove();
+        }
+    });
+});

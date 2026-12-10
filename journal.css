@@ -1090,3 +1090,32 @@ body.personal .work-card a.cover small {
   color: #fff8e9 !important;
   opacity: 1 !important;
 }
+
+/* Techno live preview */
+.beatcheck-live-preview {
+    background: #080808;
+    border: 2px solid #222;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 100%;
+}
+.beatcheck-live-preview iframe {
+    display: block;
+    width: 100%;
+    height: 430px;
+    border: 0;
+    background: #080808;
+}
+.beatcheck-live-link {
+    display: block;
+    padding: 16px;
+    color: #c5ff00 !important;
+    background: #080808;
+    font-weight: 700;
+    text-align: center;
+}
+@media (max-width: 600px) {
+    .beatcheck-live-preview iframe {
+        height: 360px;
+    }
+}
