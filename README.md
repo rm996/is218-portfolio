@@ -34,3 +34,15 @@ requests, ticket management and service status tracking.
 - [Interactive application](https://priyabriya.github.io/Group-Customer-Studio/app.html)
 - [Case study](https://rm996.github.io/is218-portfolio/projects/group.html)
 - [Source code](https://github.com/priyabriya/Group-Customer-Studio)
+
+
+## Final Bench & Bolt redesign
+
+- [Interactive cycling studio](https://priyabriya.github.io/Group-Customer-Studio/index.html?v=6963f69)
+- [Customer portal](https://priyabriya.github.io/Group-Customer-Studio/app.html)
+- [Coordinator desk](https://priyabriya.github.io/Group-Customer-Studio/admin.html)
+- [Portfolio case study](https://rm996.github.io/is218-portfolio/projects/group.html)
+
+The final redesign includes consistent workshop branding,
+animated bicycle illustrations, moving typography,
+interactive ticket styling and reduced-motion support.
