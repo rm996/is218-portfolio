@@ -1054,3 +1054,39 @@ body.personal #work .journal-preview:first-of-type button:hover {
   background: #baf38d !important;
   color: #19261e !important;
 }
+
+/* Case study dark preview text fix */
+body.personal:has(a[href*="is218-beatcheck"]) .journal-preview,
+body.personal:has(a[href*="Group-Customer-Studio"]) .journal-preview {
+  color: #ffffff !important;
+}
+
+body.personal:not(:has(#work)) .journal-preview * {
+  color: #ffffff !important;
+}
+
+/* BeatCheck case study dark box text */
+body.beatcheck-page .design-card,
+body.beatcheck-page .design-card *,
+body.beatcheck-page .journal-preview,
+body.beatcheck-page .journal-preview * {
+  color: #fff8e9 !important;
+  opacity: 1 !important;
+}
+
+
+/* BeatCheck case study cover text colors */
+
+body.personal .work-card a.cover.beatcheck-cover h3 {
+  color: #1ed760 !important;
+}
+
+body.personal .work-card a.cover[href*="arcade.html"] h3 {
+  color: #d8a4ff !important;
+}
+
+body.personal .work-card a.cover span,
+body.personal .work-card a.cover small {
+  color: #fff8e9 !important;
+  opacity: 1 !important;
+}
